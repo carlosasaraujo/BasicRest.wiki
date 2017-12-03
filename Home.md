@@ -2,6 +2,7 @@ Welcome to the BasicRest wiki!
 
 [Rest youtube video 1](https://www.youtube.com/watch?v=k7J_FJWiFu8)
 
+[Rest youtube video](https://www.youtube.com/watch?v=LooL6_chvN4)
 
 http://apigee.com/console/twitter
 
