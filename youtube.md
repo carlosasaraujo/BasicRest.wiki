@@ -1,0 +1,1 @@
+https://blog.octo.com/pt-br/projetando-uma-api-rest/#abstract
