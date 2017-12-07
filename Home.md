@@ -16,5 +16,10 @@ https://www.youtube.com/watch?v=rJesac0_Ftw
 CSS
 https://www.youtube.com/watch?v=Awmx8XlgcaE
 
+API
+https://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
+
+https://swagger.io/docs/specification/about/ (Documentação)
+
 
 
